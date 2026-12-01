@@ -1,0 +1,63 @@
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp
+*.log
+tmp/
+*.zip
+
+# Dados (pacientes, telefones, CPFs) nunca entram no otools: ficam em ..\planilhas
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.jsonl
+*.pdf
+
+# Python (ambiente criado pelo instalar.cmd / uv sync)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Rust
+**/sample/
+# Generated build artifacts and dependencies
+/target/
+**/target/
+
+# Cargo package lock for libraries (uncomment if this is a library crate)
+# Cargo.lock
+
+# Cargo local cache / installation artifacts
+**/*.rs.bk
+Cargo.lock.bak
+
+# IDE & Editor specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files created by Excel / Office
+~$*.xlsx
+~$*.xls
+
+disparos/recaptacao/info.md

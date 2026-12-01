@@ -1,0 +1,23 @@
+{
+  "titulo": "Mutirão Saúde da Gente — 13ª Edição",
+  "titulo_doc": "Relatório de Disparos — Saúde da Gente 13ª Edição",
+  "evento_curto": "Saúde da Gente · 13ª Edição",
+  "rodape": "Mutirão Saúde da Gente · 13ª Edição",
+  "intro": "Resultado da convocação dos pacientes via WhatsApp para a <b>13ª Edição do Saúde da Gente</b>, realizada de <b>26 a 29 de outubro de 2026</b> no Bairro Ipiranga, com campanhas clínicas para os pacientes agendados e uma convocação geral para os moradores do Ipiranga e entorno.",
+  "emissao": "18/11/2026",
+  "mensagem": "Convocação para a 13ª Edição do Saúde da Gente (26 a 29/10, Bairro Ipiranga, próximo ao Condomínio Belle Nature B, com link de localização), com nome do paciente, data e procedimento. A convocação geral por bairros divulgou o mutirão aos moradores do Ipiranga e entorno.",
+  "fonte": "relatório consolidado das 9 campanhas da 13ª edição (ChatFast/WhatsApp) e base de agendamentos",
+  "fonte_lista": "; lista de pacientes atendidos (prestação de contas) de 26 a 29/10/2026.",
+  "periodo": ["26/10/2026", "27/10/2026", "28/10/2026", "29/10/2026"],
+  "periodo_txt": "26 a 29/10",
+  "nota_abas": "laboratório inclui PSA e beta-hCG; ginecologia, HPV e citologia; dermatologia, pequenas cirurgias; ultrassonografia municipal e estadual = aba Ultrassom",
+  "abas": {"LABORATÓRIO": ["LABORATÓRIO", "PSA", "BETA"], "USG (MUNICIPAL)": ["ULTRASSOM"], "USG (ESTADO)": ["ULTRASSOM"],
+           "RESSONÂNCIA": ["RESSONÂNCIA"], "ORTOPEDIA": ["ORTOPEDIA"], "CARDIOLOGIA": ["CARDIOLOGIA"], "MAMOGRAFIA": ["MAMOGRAFIA"],
+           "GINECOLOGIA": ["GINECOLOGIA", "HPV E CITOLOGIA"], "DERMATOLOGIA": ["DERMATOLOGIA", "CIRURGIAS DERMATO"], "PEDIATRIA": ["PEDIATRA"],
+           "ENDOCRINOLOGIA": ["ENDOCRINO"], "TOMOGRAFIA": ["TOMOGRAFIA"], "DENSITOMETRIA ÓSSEA": ["DENSITOMETRIA"],
+           "ECOCARDIOGRAMA": ["ECOCARDIOGRAMA"], "ESPIROMETRIA": ["ESPIROMETRIA"]},
+  "nomes": {"LABORATÓRIO": "Exames laboratoriais", "USG (MUNICIPAL)": "Ultrassonografia (municipal)", "USG (ESTADO)": "Ultrassonografia (estado)",
+            "RESSONÂNCIA": "Ressonância magnética", "DENSITOMETRIA ÓSSEA": "Densitometria óssea", "ORTOPEDIA": "Ortopedia", "CARDIOLOGIA": "Cardiologia",
+            "MAMOGRAFIA": "Mamografia", "GINECOLOGIA": "Ginecologia", "DERMATOLOGIA": "Dermatologia", "PEDIATRIA": "Pediatria",
+            "ENDOCRINOLOGIA": "Endocrinologia", "TOMOGRAFIA": "Tomografia", "ECOCARDIOGRAMA": "Ecocardiograma", "ESPIROMETRIA": "Espirometria"}
+}

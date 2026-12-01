@@ -1,0 +1,62 @@
+{
+  "evento": "Mais Saúde 6ª edição",
+  "nome_arquivo": "24-a-28-11-2026-MaisSaude-6edicao",
+  "dias": ["24/11/2026", "25/11/2026", "26/11/2026", "27/11/2026", "28/11/2026"],
+  "datas_estritas": true,
+  "_datas_estritas": "true = reproduz a Envios entregue em 20/11 (datas digitadas errado foram para o fim da fila); false = lê essas datas",
+  "local":"Quadra Esportiva - Rua 91, 50-72, Novo Gama - GO, CEP 72860-549 📌 https://maps.google.com/?q=-16.065895,-48.031616",
+  "vagas": {
+    "CARDIOLOGIA":          [70, 70, 70, 70, 70],
+    "DERMATOLOGIA":         [30, 30, 30, 30, 30],
+    "ENDOCRINOLOGIA":       [25, 25, 25, 25, 25],
+    "GINECOLOGIA":          [30, 0, 30, 30, 30],
+    "ORTOPEDIA":            [100, 100, 100, 100, 100],
+    "OTORRINOLARINGOLOGIA": [10, 10, 20, 20, 20],
+    "PEDIATRIA":            [30, 30, 30, 30, 30],
+    "REUMATOLOGIA":         [18, 18, 18, 18, 18],
+    "ECOCARDIOGRAMA":       [40, 25, 40, 40, 40],
+    "MAMOGRAFIA":           [40, 40, 40, 40, 40],
+    "ULTRASSOM":            [220, 220, 220, 220, 220]
+  },
+  "segurar": {
+    "TOMOGRAFIA": "aguardando resposta quanto às áreas (Flávia, 20/11)",
+    "RESSONANCIA": "Flávia vai olhar a planilha original para saber as áreas (20/11)",
+    "ESPIROMETRIA": "continua aguardando - não disparar (Flávia, 20/11)"
+  },
+  "notas_vagas": {
+    "GINECOLOGIA": "sem ginecologia no dia 25",
+    "OTORRINOLARINGOLOGIA": "dias 24 e 25 só à tarde (10 pacientes)"
+  },
+  "procedimento": {
+    "CARDIOLOGIA": "Consulta em Cardiologia",
+    "DERMATOLOGIA": "Consulta em Dermatologia",
+    "ENDOCRINOLOGIA": "Consulta em Endocrinologia",
+    "GINECOLOGIA": "Consulta em Ginecologia",
+    "ORTOPEDIA": "Consulta em Ortopedia",
+    "OTORRINOLARINGOLOGIA": "Consulta em Otorrinolaringologia",
+    "PEDIATRIA": "Consulta em Pediatria",
+    "REUMATOLOGIA": "Consulta em Reumatologia",
+    "ECOCARDIOGRAMA": "Ecocardiograma",
+    "MAMOGRAFIA": "Mamografia",
+    "ULTRASSOM": "Ultrassonografia"
+  },
+  "usg": {
+    "USG ABDÔMEN TOTAL": "abdômen total",
+    "USG MAMÁRIA": "mama",
+    "USG AXILAS": "axilas",
+    "USG PÉLVICA": "pélvica",
+    "USG TIREÓIDE": "tireoide",
+    "USG PRÓSTATA (VIA ABDOMINAL)": "próstata",
+    "USG APARELHO URINÁRIO": "aparelho urinário",
+    "USG PARTES MOLES": "partes moles"
+  },
+  "usg_fora_da_lista": "abdômen total",
+  "_usg_regulacao": "nomes usados só nas correções (--correcoes): os tipos que tinham virado abdômen total voltam ao nome da regulação",
+  "usg_regulacao": {
+    "USG ARTICULAÇÃO": "articulação",
+    "USG PAREDE ABDOMINAL": "parede abdominal",
+    "USG DA REGIÃO INGUINAL": "região inguinal",
+    "USG BOLSA ESCROTAL": "bolsa escrotal",
+    "USG ABDÔMEN SUPERIOR": "abdômen superior"
+  }
+}

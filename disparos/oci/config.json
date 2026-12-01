@@ -1,0 +1,94 @@
+{
+  "horarios_padrao": [
+    "07:30H",
+    "08:00H",
+    "08:30H",
+    "09:00H",
+    "09:30H",
+    "10:00H",
+    "10:30H",
+    "11:00H",
+    "12:30H",
+    "13:00H",
+    "13:30H",
+    "14:00H",
+    "14:30H",
+    "15:00H",
+    "15:30H",
+    "16:00H"
+  ],
+  "vagas_padrao": 4,
+  "corte_tarde": "13:00",
+  "vagas_por_turno_padrao": {
+    "MANHA": 30,
+    "TARDE": 30
+  },
+  "vagas_por_turno": {
+    "Cardiologia": {
+      "MANHA": 20,
+      "TARDE": 20
+    },
+    "Risco Cirúrgico": {
+      "MANHA": 30,
+      "TARDE": 30
+    },
+    "Samambaia_Ortopedia": {
+      "MANHA": 30,
+      "TARDE": 60
+    },
+    "Ortopedia": {
+      "MANHA": 30,
+      "TARDE": 30
+    }
+  },
+  "polos": {
+    "Sobradinho": {
+      "endereco": "Centro Clínico Sobradinho - Q 8 ao lado do Hospital Regional de Sobradinho - Sobradinho, Brasília - DF, 73005-080",
+      "link": "https://maps.app.goo.gl/bwhpSzdVEsBn3bDb9"
+    },
+    "Samambaia": {
+      "endereco": "Centro Clínico Samambaia - QS 122 Conjunto 3 lote 01/06 - Samambaia, Brasília - DF, 72304-523",
+      "link": "https://maps.app.goo.gl/EgtvqhUE8sEoVxEd8"
+    },
+    "Gama": {
+      "endereco": "Centro de Imagens do Gama - Quadra 10 Lote 16/17 Setor Lojas 1 e 2 - Gama Oeste, Brasília - DF, 72425-132 (Entrada por trás do prédio)",
+      "link": "https://maps.app.goo.gl/tpu3EdUojQnr8HS56?g_st=ic"
+    }
+  },
+  "horarios_por_especialidade": {
+    "Cardiologia": [
+      "07:30H",
+      "08:00H",
+      "08:30H",
+      "09:00H",
+      "09:30H",
+      "10:00H",
+      "10:30H",
+      "11:00H",
+      "12:30H",
+      "13:00H",
+      "13:30H",
+      "14:00H",
+      "14:30H",
+      "15:00H",
+      "15:30H"
+    ],
+    "Risco Cirúrgico": [
+      "07:30H",
+      "08:00H",
+      "08:30H",
+      "09:00H",
+      "09:30H",
+      "10:00H",
+      "10:30H",
+      "11:00H",
+      "12:30H",
+      "13:00H",
+      "13:30H",
+      "14:00H",
+      "14:30H",
+      "15:00H",
+      "15:30H"
+    ]
+  }
+}
