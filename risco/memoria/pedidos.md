@@ -20,6 +20,7 @@ A equipe pede com frases curtas e espera o mesmo formato das outras vezes.
 | "roda o robô para a consulta do dia X" | `consultas X --ensaio`, mostrar, depois sem `--ensaio` | 6 |
 | "esse paciente não está agendado" (com print) | Achar a linha pelo CPF, ver o HISTÓRICO e corrigir com backup | casos-especiais |
 | "o paciente faleceu" (print do ChatFast) | DESFECHO de óbito | casos-especiais |
+| "reavalie os pacientes que já realizaram, corrigindo os erros" | `backup` → CPFs da JÁ REALIZOU (robô + abas) → `paciente <cpfs>` → comparar antes × depois → ler as condutas dos retornos sem conclusão → corrigir a regra → ensaio → `paciente` dos que mudam → `agendas` | visao-geral, 8 |
 | "paciente de risco está em cardio adulto, corrija e diga por quê" (nome + CPF) | `paciente <cpf>` → texto e pedidos do Klingo → corrigir a regra se for o caso → `paciente <cpf>` + `agendas --so "<polo>"` | casos-especiais, 8 |
 
 **Confirme antes de gerar:**

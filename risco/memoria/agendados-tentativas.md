@@ -38,6 +38,8 @@ Decididas com a equipe entre 12/11 e 26/11/2026. O código está em `cardio-agen
 - Vem da planilha do dia: "JA FEZ A CIRURGIA", "CANCELADA", óbito, desistência ou texto com "ENCERRAR".
 - **"JA FEZ O RETORNO"** → "DIZ QUE JÁ FEZ O RETORNO (CONFERIR NO KLINGO)" (18/11).
 - O médico anotou no Klingo que a cirurgia ou o risco já foi feito.
+- **NÃO LIBERADO NO RETORNO** (01/12/2026): retorno sem conclusão em que o médico pediu exame novo, encaminhou ou
+  escreveu "NÃO LIBERADO". O polo vê se o exame foi feito: volta para APTOS (novo retorno) ou ✔ ENCERRAR OCI.
 - Agendado com conclusão no Klingo ("desmarcar?").
 - **3 ou mais tentativas**, mas **só se não estiver agendado** (23/11: quem agendou justamente na 3ª tentativa fica em
   AGENDADOS; se faltar, conta a 4ª e aí vai para A TRATAR).

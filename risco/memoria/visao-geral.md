@@ -70,6 +70,22 @@ estavam anexados e válidos e se o retorno já tinha acontecido. O pedido foi um
 
 Algumas consultas finalizadas são "PACIENTE NÃO COMPARECEU" e vão para a CONFERIR.
 
+**Reavaliação da JÁ REALIZOU (01/12/2026, "reavalie os pacientes que já realizaram, corrigindo os erros"):** 462
+reconferidos no Klingo com as regras do dia (o `atualizar` nunca reconfere JÁ REALIZOU).
+- 6 trocaram de Adulto para Risco, pela regra da HDA de 17/11 (classificados em 10/11 e nunca reconferidos).
+- 1 voltou porque a consulta foi antes de os exames ficarem prontos.
+- **33 não estavam liberados:**
+  - 30 tinham retorno com os exames completos, mas o médico pediu MAPA, eco, holter, ergométrico, US, parecer de
+    endócrino ou pneumo, ou escreveu "NÃO LIBERADO" (FE 25%, encaminhado para angioplastia ou cirurgia cardíaca);
+  - 3 tinham "NÃO/ FORNEÇO RISCO… E SOLICITO EXAMES" lido como "FORNEÇO".
+  - Regra nova: NÃO LIBERADO NO RETORNO → A TRATAR (README 8).
+- Médico que escreve a conclusão na evolução: "RISCO CARDIOLÓGICO BAIXO PARA O PROCEDIMENTO PROPOSTO". Parecer em
+  documento "Novo": "RISCO CARDIOVASCULAR LEVE/MODERADO".
+- **Ficaram em JÁ REALIZOU sem conclusão escrita** (retorno com exames completos, evolução de uma linha e sem
+  documento). Conferir com o polo, porque um deles tem documento só com "ENDOCRINOLOGISTA…".
+- Para repetir: lista de CPFs da JÁ REALIZOU → `paciente <cpfs…>` (grava) → `agendas`. Antes, um ensaio sem gravar
+  (scratchpad `ensaio-classificar.mjs`, que importa `classificar` e compara com `resultados.jsonl`).
+
 **Quem manda:**
 - **O Klingo é a verdade (10/11):** "se o robô atualizar de acordo com o sistema não precisa voltar e validar". A
   mudança vai para o HISTÓRICO. Exceções:

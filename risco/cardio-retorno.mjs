@@ -95,14 +95,14 @@ const RISCO_INVERTIDO = `CONCLUS[AÃ]O\\s*:?\\s*(?:DE\\s+)?${GRAU}\\s+RISCO|${GR
 // PROCEDIMENTO PROPOSTO" (evolução do retorno) e "NÃO APTO"/"NÃO LIBERADO PARA" deixam de contar como conclusão
 const CONCLUSAO_DOC = new RegExp(`RISCO\\s+(?:CIR[UÚ]RGICO\\s*:?\\s*)?(?:RISCO\\s+)?(?:(?:CARDIOL[OÓ]GICO|CARDIOVASCULAR)\\s+)?(?:${GRAU.slice(3, -1)}|LEVE)|(?<!N[AÃ]O\\s{1,3})\\bAPT[OA]\\b|(?<!N[AÃ]O\\s{1,3})LIBERAD[OA]\\s+PARA|${RISCO_INVERTIDO}`, 'i');
 const CONCLUSAO_TXT = new RegExp(`RISCO\\s+CIR[UÚ]RGICO\\s*:?\\s*(?:RISCO\\s+)?${GRAU}|RISCO\\s+(?:CARDIOL[OÓ]GICO|CARDIOVASCULAR)\\s+(?:${GRAU.slice(3, -1)}|LEVE)|\\bAPT[OA]\\s+(?:CARDIOLOGICAMENTE\\s+)?PARA\\s+(?:O\\s+|A\\s+)?(?:PROCEDIMENTO|CIRURGIA)|${RISCO_INVERTIDO}` +
-  `|(?<!N[AÃ]O\\s{1,3})FORNE[CÇ]O\\s+(?:O\\s+)?(?:PARECER\\s+(?:DE\\s+)?)?RISCO\\s+CIR[UÚ]RGICO|N[AÃ]O\\s+HAVENDO\\s+MAIS\\s+NECESSIDADE|SEM\\s+NECESSIDADE\\s+DE\\s+(?:NOVA\\s+)?AVALIA[CÇ][AÃ]O`, 'i');
+  `|(?<!N[AÃ]O[\\s/]{1,3})FORNE[CÇ]O\\s+(?:O\\s+)?(?:PARECER\\s+(?:DE\\s+)?)?RISCO\\s+CIR[UÚ]RGICO|N[AÃ]O\\s+HAVENDO\\s+MAIS\\s+NECESSIDADE|SEM\\s+NECESSIDADE\\s+DE\\s+(?:NOVA\\s+)?AVALIA[CÇ][AÃ]O`, 'i');
 // o médico anotou que a cirurgia (ou o risco) já foi feito: encerra só se nenhum exame foi pedido e não há "solicito/retorno com…"
 const JA_FEITO = /CIRURGIA\s+(?:J[AÁ]\s+)?(?:FOI\s+)?(?:FEITA|REALIZADA)|J[AÁ]\s+(?:FEZ|REALIZOU)\s+(?:A\s+)?CIRURGIA|J[AÁ]\s+OPEROU|J[AÁ]\s+(?:FOI\s+)?SUBMETID[OA]|RISCO\s+(?:CIR[UÚ]RGICO\s+)?(?:J[AÁ]\s+)?(?:FEITO|REALIZADO)|J[AÁ]\s+TEM\s+(?:O\s+)?RISCO/i;
-const BLOQUEIO = /N[AÃ]O\s+FORNE[CÇ]O|SOLICIT|\bSOL\.?\s+EX|RETORNO\s+COM|TRAZER|PR[OÓ]XIMA\s+CONSULTA|N[AÃ]O\s+TROUXE|AGUARD|N[AÃ]O\s+COMPARECEU/i;
+const BLOQUEIO = /N[AÃ]O[\s/]+FORNE[CÇ]O|SOLICIT|\bSOL\.?\s+EX|RETORNO\s+COM|TRAZER|PR[OÓ]XIMA\s+CONSULTA|N[AÃ]O\s+TROUXE|AGUARD|N[AÃ]O\s+COMPARECEU/i;
 const NAO_VEIO = /N[AÃ]O\s+COMPARECEU|N[AÃ]O\s+COMPARECIMENTO|AUS[EÊ]NCIA\s+DO\s+PACIENTE/i;
 // retorno sem conclusão em que o médico NÃO liberou (01/12/2026: 30 pacientes estavam em JÁ REALIZOU com "NÃO LIBERADO",
 // "NÃO FORNEÇO RISCO", "SOLICITO MAPA/ECO/HOLTER…", "ENCAMINHO AO ENDOCRINO…" no retorno)
-const NAO_LIBERADO = /N[AÃ]O\s+(?:LIBERAD|FORNE[CÇ]O)|\bSOLICITO\b|\bSOL\.?\s+(?:US|ECO|MAPA|HOLTER|TESTE|EXAMES?|NOV)|ENCAMINH[OA]\b|\bAGUARDO\b|REFOR[CÇ]O\s+A\s+NECESS/i;
+const NAO_LIBERADO = /N[AÃ]O[\s/]+(?:LIBERAD|FORNE[CÇ]O)|\bSOLICITO\b|\bSOL\.?\s+(?:US|ECO|MAPA|HOLTER|TESTE|EXAMES?|NOV)|ENCAMINH[OA]\b|\bAGUARDO\b|REFOR[CÇ]O\s+A\s+NECESS/i;
 // trecho curto do texto do médico (para EVIDÊNCIAS/CONFERIR)
 // a evolução vem em campos separados por " | " (alguns só "SIM"/"NÃO" ou o rótulo vazio "NOME DO EXAME TEXTO"): tira o que não é texto
 const limpo = t => String(t || '').replace(/NOME DO EXAME TEXTO/gi, ' ').split(/\s*\|+\s*/).map(s => s.replace(/\s+/g, ' ').trim())

@@ -37,9 +37,15 @@ type: project
   **minimizado não**. O editor do Apps Script não desenha e a planilha não mostra a ROBÔ reexibida.
 - **Aba da planilha atrás da aba do Klingo** também conta como "oculta". O `sheets.mjs` já traz a aba para a frente
   (`paraFrente`) antes de colar.
+- **01/12/2026:** a CONFERIR trouxe "Não consegui ler a planilha do dia… conexão com o Chrome fechada" e "Planilha do
+  dia sem as abas… Arquivo não disponível off-line". As duas falhas foram passageiras. `agendas --sem-google` (não cola)
+  leu as mesmas planilhas e deu os mesmos números (agendados, faltaram, tentativas). Números iguais = a colagem estava
+  completa e não precisa colar de novo. Se mudarem, rode `agendas`.
 
 **Resposta:** quantos pacientes em cada aba e o que mudou, os principais motivos da CONFERIR e qualquer planilha que não
 recebeu a colagem.
+- **Para saber o que mudou:** rode `backup depois-atualizar` e compare com o `antes-atualizar` do mesmo dia. Conte os
+  CPFs (coluna H) por aba nas 4 planilhas dos polos e diga quantos mudaram de aba. Foi assim em 01/12/2026.
 
 **Why:** cada rodada real ensinou algo que quebrava em silêncio.
 **How to apply:** siga a ordem. Diante de um erro novo, registre aqui o sintoma e a saída.

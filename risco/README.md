@@ -285,9 +285,19 @@ O código fica em `apps-script\ControleCardio.gs` e é **o mesmo nas 5 planilhas
   retorno.
 
 **JÁ REALIZOU** quando uma destas acontece:
-- um documento com a conclusão do risco ("Risco BAIXO…", "APTA…", "FORNEÇO RISCO CIRÚRGICO");
-- um retorno finalizado **depois** dos exames completos;
+- um documento com a conclusão do risco ("Risco BAIXO…", "APTA…", "FORNEÇO RISCO CIRÚRGICO", "RISCO CARDIOVASCULAR
+  LEVE/MODERADO") ou a conclusão na evolução ("RISCO CARDIOLÓGICO BAIXO PARA O PROCEDIMENTO PROPOSTO");
+- um retorno finalizado **depois** dos exames completos, **se o médico não deixou de liberar** (ver abaixo);
 - nenhum exame pedido e o médico anotou "CIRURGIA JÁ FEITA" ou "JÁ TEM RISCO".
+
+**NÃO LIBERADO NO RETORNO** (desde 01/12/2026), que vai para **A TRATAR** e não para JÁ REALIZOU:
+- O retorno não tem conclusão e o médico escreveu "NÃO LIBERADO", "NÃO FORNEÇO RISCO", "SOLICITO MAPA/ECO/HOLTER/…",
+  "ENCAMINHO…", "AGUARDO…" ou "REFORÇO A NECESSIDADE…", ou pediu exame novo (pedido de ECG não conta).
+- Vale só o texto do próprio retorno. Muitos médicos copiam a 1ª consulta no começo da evolução, então o robô usa o que
+  vem depois da data do retorno ("09/11/26 PRE OP CATARATA RETORNA COM EXAMES…").
+- O polo vê o exame ou o encaminhamento e decide: ↩ VOLTAR P/ APTOS (fez o exame e precisa de novo retorno) ou
+  ✔ ENCERRAR OCI.
+- "NÃO/ FORNEÇO" ou "NÃO / FORNEÇO" (com barra) também é "não forneço".
 
 **Quem manda:**
 - **O Klingo é a verdade:** o robô pode trocar a marcação do polo, e a mudança fica no HISTÓRICO.
