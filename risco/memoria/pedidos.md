@@ -15,6 +15,7 @@ A equipe pede com frases curtas e espera o mesmo formato das outras vezes.
 | "mais N para completar o dia dd/mm" | Complementar: `--excluir` **todas** as Envios anteriores do dia, `--sufixo COMPLEMENTO` (ou `-2`, `-3`…), OCI própria | 3 |
 | "me dê a OCI desses disparos" | `retorno_cardio.py --da-envios <Envios> … --sufixo … --vagas …` | 3 |
 | "passe para o dia" | Colar as linhas da COMUNICADO no **fim** da aba COMUNICADOS da planilha do dia do polo (com backup) | 3, passo 8 |
+| "lista com 80 pacientes de risco de eletrocardiograma, mais antigos, priorize Samambaia e complete com Sobradinho" (01/12/2026) | Aba NÃO APTOS das planilhas de Risco (backup do dia), só ECG = NÃO, com telefone, ordem de 1ª consulta; 1º o polo pedido inteiro, depois o outro até N. ECG "NÃO PEDIDO"/"?" e APTO\* (APTOS, ECG no dia do retorno) ficam fora — diga quantos são. Saída em `planilhas\consultas\cardio\LISTA ECG RISCO…xlsx`. Não é tentativa: sem `envio` | planilhas-do-polo |
 | "coloque no agendados", "fiz o disparo" | `node cardio-retorno.mjs envio <Envios>` | 3, passo 7 |
 | "revise as confirmações de hoje" | Só leitura nas planilhas do dia do polo; responder com a lista no chat | 4 |
 | "roda o robô para a consulta do dia X" | `consultas X --ensaio`, mostrar, depois sem `--ensaio` | 6 |
